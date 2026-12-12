@@ -13,7 +13,7 @@ and their spin-offs (Holiday, Valentine, Summer, Featuring XYY, XiYangYang),
 so they run on modern 64-bit-only phones (arm64, Android 14+).
 The game's original 32-bit ARM code runs inside a 64-bit app through a built-in translation layer.
 
-This repository is the **official download page**. The source code is not published.
+This repository is the **official page for the Where's MyPatcher project**. The source code is not published.
 
 ### Download
 
@@ -51,7 +51,7 @@ With great love for Disney, Creature Feep and the Where's My Water series.
 чтобы они работали на современных телефонах (только arm64, Android 14+).
 Исходный 32-битный ARM-код игры выполняется внутри 64-битного приложения встроенной прослойкой.
 
-Этот репозиторий — **официальная страница загрузки**. Исходный код не публикуется.
+Этот репозиторий — **официальная страница загрузки проекта Where's MyPatcher**. Исходный код не публикуется.
 
 ### Скачать
 
